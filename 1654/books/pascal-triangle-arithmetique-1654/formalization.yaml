@@ -1,0 +1,79 @@
+version: "v0.4"
+project:
+  name: "pascal-triangle-arithmetique-1654"
+  description: "Lean 4 (v4.36.0) formalization of Trait\u00e9 du triangle arithm\u00e9tique"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "Trait\u00e9 du triangle arithm\u00e9tique"
+    authors:
+      - "Blaise Pascal"
+    id: "pascal-triangle-arithmetique-1654"
+    type: "book"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1654
+    url: "https://fr.wikisource.org/wiki/Trait%C3%A9_du_triangle_arithm%C3%A9tique"
+    source_category: "books"
+    venue: "Guillaume Desprez, Paris (1665); reprinted in Oeuvres de Blaise Pascal (Brunschvicg-Boutroux ed., Hachette, 1908), tome III, p. 433-503"
+    note: "Printed 1654, published posthumously 1665. Public domain in the United States: first published 1665, before 1931 (US copyright term expired)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.consequence_12"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.consequence_19"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.problem_closed_form"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.pascalCell_eq_choose"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.numericOrder_eq_pascalCell"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.comb_prop_1"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.comb_prop_2"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.comb_prop_3"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.party_prop_1"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.party_prop_2"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.party_prop_3"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.party_prop_4"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.binomial_pow"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_triangle_arithmetique_1654.apotome_pow"
+      file: "Papers/pascal_triangle_arithmetique_1654/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"

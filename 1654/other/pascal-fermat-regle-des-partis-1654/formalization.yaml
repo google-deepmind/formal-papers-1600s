@@ -1,0 +1,94 @@
+version: "v0.4"
+project:
+  name: "pascal-fermat-regle-des-partis-1654"
+  description: "Lean 4 (v4.36.0) formalization of Lettre de Pascal \u00e0 Fermat (24 ao\u00fbt 1654) \u2014 R\u00e8gle des partis"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "Lettre de Pascal \u00e0 Fermat (24 ao\u00fbt 1654) \u2014 R\u00e8gle des partis"
+    authors:
+      - "Blaise Pascal"
+    id: "pascal-fermat-regle-des-partis-1654"
+    type: "other"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1654
+    url: "https://fr.wikisource.org/wiki/%C5%92uvres_de_Blaise_Pascal/Lettre_de_Pascal_%C3%A0_Fermat_(24_ao%C3%BBt_1654)"
+    source_category: "other"
+    venue: "Varia Opera Mathematica D. Petri de Fermat (1679); reprinted in Oeuvres de Blaise Pascal (Brunschvicg-Boutroux ed., Hachette, 1908), tome III, p. 399-412"
+    note: "Letter of 24 August 1654 from Blaise Pascal to Pierre de Fermat analyzing Pascal's recursive method and Fermat's combinatorial method; URL is the Wikisource transcription in Oeuvres de Blaise Pascal. Public domain worldwide (written 1654, first published 1679, before 1931)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.winners_nonempty_of_ge_horizon"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.no_double_win_iff"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.no_double_win_horizon_iff_three_or_more"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.pascalShare_sum_eq_one"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.pascalShare_unique"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.naturalShare_eq_pascalShare"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.roberval_horizon_independence"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.feignedRec_eq_feignedShare"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.methods_agree_of_no_double_win"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.two_player_all_methods_agree"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.two_player_binomial_formula"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.example_two_players_shares"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.example_three_players_naive_counts"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.example_three_players_feigned_breakdown"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.example_three_players_feigned_shares"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.example_three_players_natural_shares"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.pascal_refutation_three_players"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.example_three_players_112_agreement"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.pascal_fermat_regle_des_partis_1654.example_three_players_112_double_win_exists"
+      file: "Papers/pascal_fermat_regle_des_partis_1654/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"
