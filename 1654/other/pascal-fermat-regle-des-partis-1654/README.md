@@ -1,5 +1,7 @@
 # Lettre de Pascal à Fermat (24 août 1654) — Règle des partis
 
+> This formalization is of the specific version of the work recorded in [`formalization.yaml`](formalization.yaml). The author(s) may have revised or updated the work since then or published a newer version elsewhere. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 (`v4.36.0`) formalization of Blaise Pascal's letter of 24 August 1654 to Pierre de Fermat on the Problem of Points (*règle des partis*).
 
 ## Source & Attribution
