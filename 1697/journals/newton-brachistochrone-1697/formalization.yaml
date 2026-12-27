@@ -1,0 +1,166 @@
+version: "v0.4"
+project:
+  name: "newton-brachistochrone-1697"
+  description: "Newton's two problems on least time and the powers of secant distances, Acta Eruditorum (1697)"
+  authors:
+    - "Hirofumi Nakano"
+  license: "Apache-2.0"
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+sources:
+  - title: "Epistola missa ad praenobilem virum D. Carolum Mountague, in qua solvuntur duo problemata mathematica (Problema I and Problema II)"
+    authors:
+      - "Isaac Newton"
+    id: "newton-brachistochrone-1697"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1697
+    url: "https://archive.org/details/s1id13206640/page/223/mode/1up"
+    source_category: "journals"
+    venue: "Acta Eruditorum, May 1697, pp. 223-224"
+    language: "la"
+    note: "Anonymous communication attributed to Isaac Newton. The selected historical printing predates 1931. Wellcome Library scan marked Public Domain. The short title is normalized."
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/raphos-com/lean-mechanics"
+    relationship: "independent"
+    note: "Related cycloid kinematics and stationarity. No code dependency."
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "OpenAI Codex"
+      prompting_notes: "The user specified the two mathematical problems, the comparison argument and the verification requirements. AI agents wrote and checked the Lean development."
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.newton_brachistochrone_1697.existsUnique_angle"
+      file: "Papers/newton_brachistochrone_1697/Angle.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.newton_similarity"
+      file: "Papers/newton_brachistochrone_1697/Angle.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.newton_parameters"
+      file: "Papers/newton_brachistochrone_1697/Angle.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.cycloidMotion"
+      file: "Papers/newton_brachistochrone_1697/Cycloid.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.cycloid_energy"
+      file: "Papers/newton_brachistochrone_1697/Cycloid.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.comparison_identity"
+      file: "Papers/newton_brachistochrone_1697/Comparison.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.Motion.ae_comparison_identity"
+      file: "Papers/newton_brachistochrone_1697/Comparison.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.Motion.comparison_le"
+      file: "Papers/newton_brachistochrone_1697/Comparison.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.Motion.time_lower_bound"
+      file: "Papers/newton_brachistochrone_1697/Comparison.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.Motion.comparison_nonpos"
+      file: "Papers/newton_brachistochrone_1697/Rigidity.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.Motion.unique_cycloid"
+      file: "Papers/newton_brachistochrone_1697/Rigidity.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.problemI"
+      file: "Papers/newton_brachistochrone_1697/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.problemI_left"
+      file: "Papers/newton_brachistochrone_1697/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.vertical_identity"
+      file: "Papers/newton_brachistochrone_1697/Vertical.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.Motion.depth_bound"
+      file: "Papers/newton_brachistochrone_1697/Vertical.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.vertical_optimal"
+      file: "Papers/newton_brachistochrone_1697/Vertical.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.level_optimal"
+      file: "Papers/newton_brachistochrone_1697/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.origin_optimal"
+      file: "Papers/newton_brachistochrone_1697/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.not_motion_of_neg_depth"
+      file: "Papers/newton_brachistochrone_1697/Vertical.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.has_fastest_iff"
+      file: "Papers/newton_brachistochrone_1697/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.newton_power_sum"
+      file: "Papers/newton_brachistochrone_1697/PowerSums.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.quadratic_power_sums"
+      file: "Papers/newton_brachistochrone_1697/PowerSums.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.quadratic_recurrence"
+      file: "Papers/newton_brachistochrone_1697/PowerSums.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.quadratic_cubic_constant_iff"
+      file: "Papers/newton_brachistochrone_1697/PowerSums.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.cubic_power_sums"
+      file: "Papers/newton_brachistochrone_1697/PowerSums.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.cubic_recurrence"
+      file: "Papers/newton_brachistochrone_1697/PowerSums.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.newton_transversal"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.PositiveRadial.intersections"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.PositiveRadial.secant"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.projectedRadius_positive"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.projectedRadius_pow"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.even_directed_curve"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.unsigned_curve"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.odd_constant_zero"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.odd_directed_curve"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+    - declaration: "Papers.newton_brachistochrone_1697.problemII"
+      file: "Papers/newton_brachistochrone_1697/Radial.lean"
+      sorry_count: 0
+fidelity:
+  notes:
+    - title: "Physical time and the cusp"
+      kind: "clarification"
+      summary: "The original gives a construction without an analytic minimality proof. A modern shifted comparison, inspired by Lawlor (1996), proves the optimum in a larger class of absolutely continuous motions."
+      source_location: "p. 223, Problema I"
+    - title: "Signed coordinates"
+      kind: "convention"
+      summary: "Orientation reversal changes odd signed powers. The coordinate normalization, coefficient signs and unsigned interpretation are made explicit. Positive continuous radial graphs supply separate existence witnesses."
+      source_location: "pp. 223-224, Problema II"
+review:
+  status: "self-assessed"
